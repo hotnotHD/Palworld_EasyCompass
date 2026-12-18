@@ -1,0 +1,11 @@
+{
+  "ModName": "EasyAtlas - компас гильдии",
+  "PackageName": "EasyAtlas",
+  "Thumbnail": "thumbnail.png",
+  "Version": "0.5.3",
+  "DebugMode": false,
+  "Author": "hotnotHD",
+  "Dependencies": ["UE4SSExperimentalPW"],
+  "Tags": ["UE4SS", "User Interface", "Utilities"],
+  "InstallRule": [{"Type": "Lua", "Targets": ["./Scripts"]}]
+}
