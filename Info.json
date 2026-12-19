@@ -1,8 +1,8 @@
 {
-  "ModName": "EasyAtlas - компас гильдии",
+  "ModName": "EasyCompass - компас гильдии",
   "PackageName": "EasyAtlas",
   "Thumbnail": "thumbnail.png",
-  "Version": "0.5.3",
+  "Version": "0.5.4",
   "DebugMode": false,
   "Author": "hotnotHD",
   "Dependencies": ["UE4SSExperimentalPW"],

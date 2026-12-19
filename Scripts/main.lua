@@ -1,4 +1,4 @@
--- EasyAtlas 0.5.3 | Метки гильдии и меню настроек.
+-- EasyCompass 0.5.4 | Метки гильдии и меню настроек.
 local settings = { enabled = false, fontSize = 10, halfAngle = 90,
     showName = true, showDistance = true, color = 1, shape = 1, edges = true }
 local shapes = {"▲", "▼", "◆", "●", "★", "+"}
@@ -39,7 +39,7 @@ local colors = {
 }
 local session
 local function log(message)
-    print("[EasyAtlas 0.5.3] " .. message .. "\n")
+    print("[EasyCompass 0.5.4] " .. message .. "\n")
 end
 
 -- Читаем только известные параметры. В файл не попадают имена и координаты.
@@ -452,7 +452,7 @@ local function openMenu(s,host)
     local panelWidth = 584
     local rowWidth = panelWidth - 46
     layout(menu,bg,0,0,panelWidth,556)
-    layout(menu,caption(menu,"EasyAtlas   /   "..tr.compass,18),22,14,410,32)
+    layout(menu,caption(menu,"EasyCompass   /   "..tr.compass,18),22,14,410,32)
     local exit = button(menu,"X",function() closeMenu(s,"X") end)
     layout(menu,exit.widget,panelWidth-62,10,42,34)
     local function options(index,title,values,y)
@@ -762,7 +762,7 @@ local function checkOptions()
         if w then
             local title = interfaceText().compass
             if entry.title~=title then
-                w:GetContent():SetText(FText("EasyAtlas · "..title))
+                w:GetContent():SetText(FText("EasyCompass · "..title))
                 entry.title=title
             end
             entry.inactive=false
@@ -776,7 +776,7 @@ local function checkOptions()
     ensureClickHook()
     local ui = {tree=host.WidgetTree,buttons={}}
     local title = interfaceText().compass
-    local w = button(ui,"EasyAtlas · "..title,nil).widget
+    local w = button(ui,"EasyCompass · "..title,nil).widget
     w:SetBackgroundColor(activeColor)
     local child = make(ui,"SizeBox")
     child:SetHeightOverride(44)
@@ -812,7 +812,7 @@ local function command(key)
         local menu = s.menu
         if menu.host then return closeMenu(s,"Options Esc") end
         menu.closing = true
-        -- Дать игре обработать это нажатие, пока EasyAtlas ещё удерживает UI.
+        -- Дать игре обработать это нажатие, пока EasyCompass ещё удерживает UI.
         -- Не трогаем другие окна и не обрабатываем Esc при закрытой панели.
         ExecuteInGameThreadAfterFrames(2,function()
             if session~=s or s.menu~=menu then return end
